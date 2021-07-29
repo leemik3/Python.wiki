@@ -1,5 +1,5 @@
 # 네이밍 컨벤션 (Naming Convention)
-- 명명 규칙, 명명 규약
+: 명명 규칙, 명명 규약
 
 
 ## 1. Camel case
