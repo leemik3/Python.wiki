@@ -22,7 +22,7 @@
 # Comments
 [PEP 257](https://www.python.org/dev/peps/pep-0257/) 참고
 
-# 네이밍 컨벤션 (Naming Convention)
+# Naming Convention
 : 명명 규칙, 명명 규약   
 
 ## 0. 밑줄(_) 사용
