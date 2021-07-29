@@ -1,5 +1,6 @@
 # 코딩 컨벤션 (Coding Convention)
 
+
 : 프로그램 코드를 작성할 때 사용되는 규칙, 기준
 : 파이썬 - PEP (Python Enhance Proposal)
     ┌ Standard Track : 새로운 기능이나 구현을 제안
