@@ -1,8 +1,8 @@
 # 코딩 컨벤션 (Coding Convention)
 
    
-: 프로그램 코드를 작성할 때 사용되는 규칙, 기준
-: 파이썬 - PEP (Python Enhance Proposal)
+- 프로그램 코드를 작성할 때 사용되는 규칙, 기준
+- 파이썬 - PEP (Python Enhance Proposal)
     ┌ Standard Track : 새로운 기능이나 구현을 제안   
     ├ Informational : (구현을 포함하지 않는) 디자인 이슈, 일반적인 지침, 혹은 커뮤니티에의 정보 제안   
     └ Process : 개발 과정의 개선 제안
