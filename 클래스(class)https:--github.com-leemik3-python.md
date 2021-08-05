@@ -24,3 +24,4 @@ class 자식클래스(부모클래스):
 ---
 ## Reference
 [상속](https://wikidocs.net/16073)
+[매직 메소드](https://wikidocs.net/70862)
