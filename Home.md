@@ -1,1 +1,3 @@
-Welcome to the python wiki!
+파이썬 주요 개념 (작성자 맞춤)
+
+- 페이지명은 기본적으로 영어
