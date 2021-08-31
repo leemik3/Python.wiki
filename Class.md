@@ -18,7 +18,7 @@ class 자식클래스(부모클래스):
 : 부모 클래스 호출하기
 ```
 def 자식(부모):
-    super().__init()
+    super().__init()  # super(자식, self).__init__()
 ```
 └ 부모 클래스의 생성자 호출
 
@@ -33,3 +33,4 @@ def 자식(부모):
 ## Reference
 [상속](https://wikidocs.net/16073)  
 [매직 메소드](https://wikidocs.net/70862)
+[super() 과 super(class, self) 의 차이](https://leemoney93.tistory.com/37)
