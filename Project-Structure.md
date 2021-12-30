@@ -1,5 +1,5 @@
 # 파이썬 프로젝트 구조
-##0
+## 0
 ```
 ├── LICENSE
 ├── Makefile           <- Makefile with commands like `make data` or `make train`
