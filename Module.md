@@ -12,5 +12,7 @@ if __name__ == '__main__':
     print(add(1,4))
 ```
 
-
+[main.py]
+```
 import mod1
+```
