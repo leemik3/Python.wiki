@@ -1,6 +1,8 @@
 # Environment Setting (개발 환경 설정)
 
 ## GPU setting
+ME : D:\install\tensorflowGPU관련 - 차례대로 install
+
 [tensorflow 공식 documentation](https://www.tensorflow.org/install/gpu?hl=ko)
 1. **NVIDIA® GPU 드라이버** - CUDA® 11.2에는 450.80.02 이상이 필요합니다.
 - ME : NVIIDA GeForce GTX 965M
