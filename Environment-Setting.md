@@ -11,7 +11,7 @@ ME : D:\install\tensorflowGPU관련 - 차례대로 install
 
 3. CUPTI는 CUDA® Toolkit과 함께 제공됩니다.
 4. **cuDNN SDK 8.1.0(cuDNN 버전)**
-- ME : D:\install\tensorflowGPU관련\cudnn-11.2-windows-x64-v8.1.0.77\cuda 의 lib, include 폴더를 C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.2 의 lib, include 폴더에 복사
+- ME : D:\install\tensorflowGPU관련\cudnn-11.2-windows-x64-v8.1.0.77\cuda 의 전체 폴더 및 파일을 C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.2 에 복사-덮어쓰기
 
 [GPU 사용 여부 확인]
 ```
