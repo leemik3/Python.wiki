@@ -7,6 +7,8 @@
 ## [Docker documentation](https://docs.docker.com/desktop/windows/install/)
 1. Docker Desktop for Windows 설치
 2. WSL install 
+- powershell 관리자권한으로 실행
+```wsl --install```
 
 ## Ubuntu
 0. wsl2 install 한 후에 ubuntu 사용 가능하게 됨
@@ -18,6 +20,7 @@
 (여기부터는 공식 documentation에 없는 듯 해서 구글링하여 참조)
 
 # Docker 관련 개념
+0. [참고1](https://wooono.tistory.com/123)
 1. Docker
 2. [Dockerfile](https://wooono.tistory.com/123)
 - DockerImage를 생성하기 위한 스크립트 (설정파일)
@@ -28,5 +31,5 @@
 2. dockerfile documentation(https://docs.docker.com/engine/reference/builder/)
 - dockerfile 안에 작성하게 되는 스크립트 명령어
 - dockerfile을 담을 디렉토리에서 vi 편집기 등을 사용하여 작성
-- 예시
+- 예시    
 ![image](https://user-images.githubusercontent.com/57309696/158912365-59945037-4a1a-43eb-993c-82056bb0d62a.png)
